@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía: Aventura Climática 2.0</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+        @media (max-width: 768px) {
+            .chart-container {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-black text-[#003F5C] leading-tight">Aventura Climática 2.0</h1>
+            <p class="text-lg md:text-xl text-[#374C80] mt-2">Un Análisis Visual de la Educación Interactiva sobre el Clima</p>
+        </header>
+
+        <main class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            <div class="md:col-span-2 bg-white rounded-lg shadow-md p-6 flex flex-col md:flex-row items-center justify-center text-center space-y-4 md:space-y-0 md:space-x-12">
+                <div>
+                    <span class="text-7xl font-black text-[#FFA600]">6</span>
+                    <p class="text-xl font-bold text-[#003F5C]">Niveles Interactivos</p>
+                    <p class="text-gray-600">Simulaciones prácticas de fenómenos climáticos clave.</p>
+                </div>
+                <div>
+                    <span class="7xl font-black text-[#FFA600]">100%</span>
+                    <p class="text-xl font-bold text-[#003F5C]">Responsivo</p>
+                    <p class="text-gray-600">Accesible en móviles, tablets y computadoras de escritorio.</p>
+                </div>
+                <div>
+                    <span class="text-7xl font-black text-[#FFA600]">1</span>
+                    <p class="text-xl font-bold text-[#003F5C]">Archivo Único</p>
+                    <p class="text-gray-600">Máxima portabilidad con una arquitectura simple.</p>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-2xl font-bold text-[#003F5C] mb-4">El Enfoque Educativo</h2>
+                <p class="text-gray-600 mb-6">El proyecto prioriza la gamificación y la simulación interactiva como sus pilares educativos, buscando maximizar la retención de conocimiento a través de la participación activa del usuario.</p>
+                <div class="chart-container">
+                    <canvas id="educationalFocusChart"></canvas>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-2xl font-bold text-[#003F5C] mb-4">Arquitectura Tecnológica</h2>
+                 <p class="text-gray-600 mb-6">La simplicidad es clave. Toda la aplicación está contenida en un solo archivo HTML, lo que demuestra un enfoque minimalista y eficiente que aprovecha las tecnologías web modernas.</p>
+                <div class="chart-container">
+                    <canvas id="techStackChart"></canvas>
+                </div>
+            </div>
+
+            <div class="md:col-span-2 bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-2xl font-bold text-[#003F5C] text-center mb-4">Flujo del Proyecto: De la Estructura a la Interacción</h2>
+                <p class="text-gray-600 text-center mb-8">Esta estructura de archivo único organiza de manera eficiente el contenido, el estilo y la lógica, creando una experiencia fluida desde la carga hasta la simulación final.</p>
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-8 text-center">
+                    <div class="p-4 border-2 border-[#003F5C] rounded-lg">
+                        <span class="text-4xl">📄</span>
+                        <h3 class="font-bold text-[#003F5C]">HTML5</h3>
+                        <p class="text-gray-600">Estructura y Contenido</p>
+                    </div>
+                    <div class="text-4xl font-black text-[#7A5195]">&rarr;</div>
+                    <div class="p-4 border-2 border-[#7A5195] rounded-lg">
+                        <span class="text-4xl">🎨</span>
+                        <h3 class="font-bold text-[#7A5195]">Tailwind CSS</h3>
+                        <p class="text-gray-600">Estilo y Responsividad</p>
+                    </div>
+                    <div class="text-4xl font-black text-[#EF5675]">&rarr;</div>
+                    <div class="p-4 border-2 border-[#EF5675] rounded-lg">
+                        <span class="text-4xl">⚙️</span>
+                        <h3 class="font-bold text-[#EF5675]">JavaScript</h3>
+                        <p class="text-gray-600">Lógica y Simulación</p>
+                    </div>
+                     <div class="text-4xl font-black text-[#FFA600]">&rarr;</div>
+                    <div class="p-4 border-2 border-[#FFA600] rounded-lg">
+                        <span class="4xl">🧠</span>
+                        <h3 class="font-bold text-[#FFA600]">API de Gemini</h3>
+                        <p class="text-gray-600">Extensión de Conocimiento</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-2xl font-bold text-[#003F5C] mb-4">Prioridad de Funcionalidades</h2>
+                 <p class="text-gray-600 mb-6">El simulador se enfoca principalmente en la jugabilidad interactiva a través del Canvas de HTML5. La API de IA, aunque potente, funciona como un recurso de apoyo especializado para extender el aprendizaje.</p>
+                <div class="chart-container">
+                    <canvas id="featurePriorityChart"></canvas>
+                </div>
+            </div>
+
+             <div class="bg-white rounded-lg shadow-md p-6 flex flex-col justify-center items-center md:col-span-2">
+                <h2 class="text-2xl font-bold text-[#003F5C] mb-4">Conclusión: Un Ecosistema de Aprendizaje Completo</h2>
+                <p class="text-gray-600 text-center mb-6">
+                    Aventura Climática 2.0 es una herramienta lúdica que transforma el aprendizaje de la climatología en una experiencia práctica y cautivadora. La integración estratégica de la IA en su programación demuestra cómo la tecnología puede generar metodologías y herramientas eficaces para la educación moderna.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="https://juanvilladr.github.io/aventura-climatica/" target="_blank" class="mt-4 bg-[#FFA600] text-white font-bold py-3 px-6 rounded-lg hover:bg-[#EF5675] transition-colors text-center">
+                        Jugar el Simulador
+                    </a>
+                    <button id="downloadButton" class="mt-4 bg-[#7A5195] text-white font-bold py-3 px-6 rounded-lg hover:bg-[#003F5C] transition-colors text-center">
+                        Descargar Infografía (HTML)
+                    </button>
+                </div>
+            </div>
+        </main>
+
+    </div>
+
+    <script>
+        const tooltipTitleCallback = {
+            plugins: {
+                tooltip: {
+                    callbacks: {
+                        title: function(tooltipItems) {
+                            const item = tooltipItems[0];
+                            let label = item.chart.data.labels[item.dataIndex];
+                            if (Array.isArray(label)) {
+                              return label.join(' ');
+                            } else {
+                              return label;
+                            }
+                        }
+                    }
+                }
+            }
+        };
+
+        const wrapLabels = (label) => {
+            const max = 16;
+            if (label.length <= max) return label;
+            const words = label.split(' ');
+            let lines = [];
+            let currentLine = '';
+            for(const word of words) {
+                if((currentLine + ' ' + word).trim().length > max) {
+                    lines.push(currentLine.trim());
+                    currentLine = word;
+                } else {
+                    currentLine = (currentLine + ' ' + word).trim();
+                }
+            }
+            if (currentLine) lines.push(currentLine.trim());
+            return lines;
+        };
+
+        const educationalFocusData = {
+            labels: ['Simulación Interactiva', 'Gamificación', 'Contenido Teórico'],
+            datasets: [{
+                label: 'Enfoque Educativo',
+                data: [65, 25, 10],
+                backgroundColor: ['#003F5C', '#7A5195', '#FFA600'],
+                borderColor: '#ffffff',
+                borderWidth: 2
+            }]
+        };
+        new Chart(document.getElementById('educationalFocusChart'), {
+            type: 'doughnut',
+            data: educationalFocusData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                ...tooltipTitleCallback,
+                plugins: {
+                     ...tooltipTitleCallback.plugins,
+                    legend: {
+                        position: 'bottom',
+                    }
+                }
+            }
+        });
+
+        const techStackData = {
+            labels: ['index.html'],
+            datasets: [
+                {
+                    label: 'HTML5 (Estructura)',
+                    data: [20],
+                    backgroundColor: '#003F5C',
+                },
+                {
+                    label: 'Tailwind CSS (Estilo)',
+                    data: [30],
+                    backgroundColor: '#7A5195',
+                },
+                {
+                    label: 'JavaScript (Lógica)',
+                    data: [50],
+                    backgroundColor: '#EF5675',
+                }
+            ]
+        };
+        new Chart(document.getElementById('techStackChart'), {
+            type: 'bar',
+            data: techStackData,
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        stacked: true,
+                        ticks: { callback: value => value + '%' }
+                    },
+                    y: {
+                        stacked: true,
+                        display: false
+                    }
+                },
+                ...tooltipTitleCallback,
+                plugins: {
+                    ...tooltipTitleCallback.plugins,
+                    legend: {
+                        position: 'bottom',
+                    },
+                    tooltip: {
+                         ...tooltipTitleCallback.plugins.tooltip,
+                        callbacks: {
+                            ...tooltipTitleCallback.plugins.tooltip.callbacks,
+                            label: function(context) {
+                                let label = context.dataset.label || '';
+                                if (label) {
+                                    label += ': ';
+                                }
+                                if (context.parsed.x !== null) {
+                                    label += context.parsed.x + '%';
+                                }
+                                return label;
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        const featurePriorityData = {
+            labels: ['Núcleo del Juego (Simulación en Canvas)', 'Extensión del Conocimiento (API de Gemini)'].map(wrapLabels),
+            datasets: [{
+                label: 'Prioridad de Desarrollo y Enfoque',
+                data: [85, 15],
+                backgroundColor: ['#003F5C', '#FFA600'],
+                borderColor: ['#003F5C', '#FFA600'],
+                borderWidth: 1,
+                borderRadius: 5
+            }]
+        };
+        new Chart(document.getElementById('featurePriorityChart'), {
+            type: 'bar',
+            data: featurePriorityData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                         ticks: { callback: value => value + '%' }
+                    }
+                },
+                ...tooltipTitleCallback,
+                 plugins: {
+                    ...tooltipTitleCallback.plugins,
+                    legend: {
+                        display: false
+                    }
+                }
+            }
+        });
+
+        document.getElementById('downloadButton').addEventListener('click', () => {
+            const htmlContent = document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'infografia_aventura_climatica.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        });
+
+    </script>
+</body>
+</html>
